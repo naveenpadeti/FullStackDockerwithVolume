@@ -3,7 +3,7 @@ version: "3.9"
 services:
   db:
     image: mysql:8.0
-    container_name: ecommerce-db-full
+    container_name: ecommerce-db-fullstack
     environment:
       MYSQL_ROOT_PASSWORD: root
       MYSQL_DATABASE: ecommerce
@@ -48,3 +48,4 @@ services:
 networks:
   ecommerce-net:
     driver: bridge
+
